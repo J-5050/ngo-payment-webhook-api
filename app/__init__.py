@@ -1,0 +1,1 @@
+"""Secure NGO payment webhook application."""

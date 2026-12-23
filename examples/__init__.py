@@ -1,0 +1,1 @@
+"""Runnable local examples; invoke with python -m examples.<module>."""

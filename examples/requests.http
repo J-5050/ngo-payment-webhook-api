@@ -1,0 +1,23 @@
+@baseUrl = http://127.0.0.1:8000
+@adminToken = replace-with-your-API_AUTH_TOKEN
+
+### Health check (public)
+GET {{baseUrl}}/health
+
+### List first page of payments (admin Bearer token required)
+GET {{baseUrl}}/payments?page=1&page_size=20
+Authorization: Bearer {{adminToken}}
+
+### Read a payment (admin Bearer token required)
+GET {{baseUrl}}/payments/pay_demo_1001
+Authorization: Bearer {{adminToken}}
+
+### List webhook events (admin Bearer token required)
+GET {{baseUrl}}/webhook-events?page=1&page_size=20
+Authorization: Bearer {{adminToken}}
+
+### List audit history (admin Bearer token required)
+GET {{baseUrl}}/audit-logs?page=1&page_size=20
+Authorization: Bearer {{adminToken}}
+
+# For a signed webhook use: python -m examples.send_webhook --payment-id pay_demo_1001 --status SUCCESS
